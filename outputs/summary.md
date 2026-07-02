@@ -98,6 +98,12 @@ larger biofilm effect on its own in this dataset.
 - LP4 (Feb 10^6) has no free-phage reference — expected, not an error.
 - Mix B extruded has no bile-treated counterpart — reported as missing.
 - Mix C is not in the raw data and is not included anywhere.
+- **Liposome-only controls are n=1, not n=3.** The February PFU liposome-only
+  controls (`LPO_1` "Empty liposomes", `LPO_2` "Lipids") have only Replicate 1
+  recorded (value 0); Replicates 2–3 are empty. No SD is computable for these
+  rows and their "0 PFU" reads rest on a single measurement. Every other
+  condition is n=3 (see Table 1, `n_replicates`). The 10^7 biofilm
+  liposome-only control is n=3 and is unaffected.
 - Triplicates treated as technical, not biological, replicates pending
   confirmation — descriptive stats only, no significance testing.
 
