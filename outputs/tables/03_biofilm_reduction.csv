@@ -1,0 +1,9 @@
+"Period","Run ID","Dose","Mix","Sample class","Condition","Extrusion","mean_od","sd_od","n_rep","control_mean_od","pct_reduction_vs_control"
+"26 June","Jun_Biofilm_10^7_A","10^7","A","Untreated biofilm control","Control",,0.123666666666667,0.0360185137579736,3,0.123666666666667,0
+"26 June","Jun_Biofilm_10^7_A","10^7","A","Liposome-only control","Liposomes",,0.091,0.0125299640861417,3,0.123666666666667,26.4150943396226
+"26 June","Jun_Biofilm_10^7_A","10^7","A","Phage liposome treatment","Non-extruded phage liposomes","Non-extruded",0.0306666666666667,0.0136503968196288,3,0.123666666666667,75.2021563342318
+"26 June","Jun_Biofilm_10^7_A","10^7","A","Control/free phage","Free phages",,0.0173333333333333,0.00450924975282289,3,0.123666666666667,85.9838274932615
+"26 June","Jun_Biofilm_10^8_AB","10^8",,"Untreated biofilm control","Control",,1.31333333333333,0.45445938579078,3,1.31333333333333,0
+"26 June","Jun_Biofilm_10^8_AB","10^8","A","Phage liposome treatment","A nonextruded","Non-extruded",0.233333333333333,0.0305505046330389,3,1.31333333333333,82.2335025380711
+"26 June","Jun_Biofilm_10^8_AB","10^8","B","Phage liposome treatment","B non ex","Non-extruded",0.144333333333333,0.0385529938310027,3,1.31333333333333,89.010152284264
+"26 June","Jun_Biofilm_10^8_AB","10^8",,"Control/free phage","Free phages",,0.113333333333333,0.00351188458428425,3,1.31333333333333,91.3705583756345

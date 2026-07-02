@@ -1,0 +1,9 @@
+"prep_label","run_id","dose","mix","extrusion","untreated_mean","untreated_sd","untreated_n","bile_mean","bile_sd","bile_n","fold_recovery","EE_pct","is_outlier_flagged","bile_missing","bile_qc_flag"
+"Feb 10^9 (LP1)","Feb_PFU_10^9","10^9",,,1033333333.33333,57735026.9189626,3,2333333333.33333,577350269.189626,3,2.25806451612903,55.7142857142857,FALSE,FALSE,
+"Feb 10^8 (LP2)","Feb_PFU_10^8","10^8",,,133333333.333333,15275252.3165195,3,466666666.666667,635085296.108588,3,3.5,71.4285714285714,TRUE,FALSE,"Outlier: Rep3 ~10x Rep1/Rep2 (CV ~136%). Included in the 3-replicate mean per analysis brief, not excluded or adjusted -- flagged pending verification against source file."
+"Feb 10^7 (LP3)","Feb_PFU_10^7","10^7",,,18333333.3333333,1527525.23165195,3,2.1e+07,2e+06,3,1.14545454545455,12.6984126984127,FALSE,FALSE,
+"Feb 10^6 (LP4)","Feb_PFU_10^6","10^6",,,8e+05,1e+05,3,3333333.33333333,577350.269189626,3,4.16666666666667,76,FALSE,FALSE,
+"Jun 10^8 Mix A (non-extruded)","Jun_PFU_10^8_AB","10^8","A","Non-extruded",66666666.6666667,15275252.3165195,3,2e+08,0,3,3,66.6666666666667,FALSE,FALSE,
+"Jun 10^8 Mix A (extruded)","Jun_PFU_10^8_AB","10^8","A","Extruded",166666666.666667,57735026.9189626,3,166666666.666667,57735026.9189626,3,1,0,FALSE,FALSE,
+"Jun 10^8 Mix B (non-extruded)","Jun_PFU_10^8_AB","10^8","B","Non-extruded",46666666.6666667,5773502.69189626,3,63333333.3333333,11547005.3837925,3,1.35714285714286,26.3157894736842,FALSE,FALSE,
+"Jun 10^8 Mix B (extruded)","Jun_PFU_10^8_AB","10^8","B","Extruded",766666666.666667,57735026.9189626,3,,,,,,FALSE,TRUE,
